@@ -1,0 +1,70 @@
+# ─── Node ───────────────────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ─── Environment / Secrets ──────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+
+
+# ─── Build outputs ──────────────────────────────────────────────────────────
+dist/
+dist-ssr/
+build/
+
+# ─── Python / ML ────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.venv/
+venv/
+
+# ML model binaries
+*.joblib
+!ml/models/
+!ml/models/*.joblib
+*.pkl
+*.h5
+*.keras
+
+# Large datasets
+ml/Agriculture_price_dataset_unclean_full_more_messy.xlsx
+ml/weather_data.csv.xlsx
+
+# ─── Editor ─────────────────────────────────────────────────────────────────
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+
+# ─── Logs ───────────────────────────────────────────────────────────────────
+logs/
+*.log
+
+# ─── Misc ───────────────────────────────────────────────────────────────────
+*.local
+.cache/
+tmp/
+temp/
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+build/
+coverage/
